@@ -1,0 +1,14 @@
+.he1{
+    color:brown;
+}
+.btn_sub{
+    background-color: rgba(8, 4, 247, 0.451);
+    border-radius: 5px;
+    margin-left: 15px;
+}
+.editicon{
+    color :green;
+}
+.deleteicon{
+    color:red;
+}
